@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="agendamento.css">
+    <title>Agendamento Médico</title>
+</head>
+<body>
+    <main>
+        <div class="agendamento">
+            <h1>Agendamento Médico</h1>
+            <form action="" id="formAgendamento">
+                <label for="nome" class="required">Nome do paciente</label>
+                <input type="text" id="nome" name="nome" required>
+                
+                <label for="email" class="required">E-mail</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="telefone" class="required">Telefone</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(99) 99999-9999" required>
+                
+                <label for="idade" class="required">Idade</label>
+                <input type="number" id="idade" name="idade" min="0" max="120" required>
+                
+                <label for="data" class="required">Data da consulta</label>
+                <input type="date" id="data" name="data" required>
+                
+                <label for="hora" class="required">Horário</label>
+                <input type="time" id="hora" name="hora" required>
+                
+                <label for="especialidade" class="required">Especialidade</label>
+                <select id="especialidade" name="especialidade" required>
+                    <option value="">Selecione uma especialidade</option>
+                    <option value="clinica-geral">Clínica Geral</option>
+                    <option value="pediatria">Pediatria</option>
+                    <option value="dermatologia">Dermatologia</option>
+                    <option value="odontologia">Odontologia</option>
+                    <option value="cardiologia">Cardiologia</option>
+                </select>
+                
+                <label class="required">Conveniado?</label>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="conveniado-sim" name="conveniado" value="sim" required>
+                        <label for="conveniado-sim">Sim</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="conveniado-nao" name="conveniado" value="nao" required>
+                        <label for="conveniado-nao">Não</label>
+                    </div>
+                </div>
+                
+                <label>Serviços adicionais</label>
+                <div class="checkbox-group">
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="retorno" name="servico" value="retorno">
+                        <label for="retorno">Retorno</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="exames" name="servico" value="exames">
+                        <label for="exames">Exames</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="teleconsulta" name="servico" value="teleconsulta">
+                        <label for="teleconsulta">Teleconsulta</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="receita-medica" name="servico" value="receita-medica">
+                        <label for="receita-medica">Receita Médica</label>
+                    </div>
+                </div>
+                
+                <label for="sintomas">Sintomas relatados</label>
+                <textarea id="sintomas" name="sintomas" rows="4" placeholder="Descrição dos sintomas principais"></textarea>
+                
+                <label for="medico" class="required">Médico Responsável</label>
+                <select id="medico" name="medico" required>
+                    <option value="">Selecione um médico</option>
+                    <option value="dr-silva">Dr. Silva</option>
+                    <option value="dra-ana">Dra. Ana</option>
+                    <option value="dr-joao">Dr. João</option>
+                </select>
+                
+                <button type="button" id="btnSalvar" onclick="salvarAgendamento(event)">Salvar Agendamento</button>
+            </form>
+        </div>
+    </main>
+</body>
+<script src="main.js"></script>
+</html>

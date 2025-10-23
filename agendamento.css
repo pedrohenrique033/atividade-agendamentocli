@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+main {
+    width: 100%;
+    max-width: 600px;
+}
+
+.agendamento {
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 150, 136, 0.15);
+    border: 1px solid #e0f2f1;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #00796b;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #00695c;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    padding: 12px;
+    border: 2px solid #e0f2f1;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #fafafa;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #00796b;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(0, 121, 107, 0.1);
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+.radio-option, .checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background-color: #f1f9f8;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.radio-option:hover, .checkbox-option:hover {
+    background-color: #e0f2f1;
+}
+
+.radio-option input, .checkbox-option input {
+    margin: 0;
+    accent-color: #00796b;
+}
+
+.radio-option label, .checkbox-option label {
+    font-weight: 500;
+    margin: 0;
+    color: #004d40;
+}
+
+button {
+    padding: 14px;
+    background: linear-gradient(135deg, #00796b 0%, #004d40 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+    box-shadow: 0 4px 15px rgba(0, 77, 64, 0.2);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #004d40 0%, #00796b 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 77, 64, 0.3);
+}
+
+.required::after {
+    content: " *";
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+
+select {
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 12px;
+    padding-right: 40px;
+}

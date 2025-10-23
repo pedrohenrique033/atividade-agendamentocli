@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Bem-Vindo</title>
+</head>
+<body>
+
+    <div class="lado-esquerdo">
+    <img src="images/medico.jpg" class="imagem" alt="imagem" width="400px" height="400px" loading="lazy">        
+    </div>
+    <div class="linha-divisoria"></div>
+
+   
+    <div class="lado-direito">
+        <main>
+            <div class="container">
+                <h1>Bem-vindo!</h1>
+                <form action="">
+                    <input type="text" id="usuario" placeholder="Digite o seu usuario">
+                    <input type="password" id="password" placeholder="Digite sua senha">
+                    <button type="button" id="btn" onclick="validarLogin(event)">Fazer login</button>
+                    <p id="mensagem-erro" style="color: red;"></p>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+ <script src="main.js"></script>
+</html>
